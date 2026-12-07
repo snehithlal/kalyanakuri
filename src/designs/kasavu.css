@@ -1,0 +1,37 @@
+.kv { --accent: #a77b1e; --accent-ink: #fff; --zari: linear-gradient(90deg, #8d6415, #e8c764 22%, #a77b1e 45%, #f3dc8c 68%, #8d6415); background: #d9ceb4; color: #43341a; min-height: 100vh; font-family: 'Cormorant Garamond', serif; font-size: 19px; }
+.kv .inv { background: repeating-linear-gradient(0deg, #0000 0 3px, #a8915a0b 3px 4px), repeating-linear-gradient(90deg, #0000 0 3px, #a8915a0b 3px 4px), #fbf6e9; border-inline: 10px solid; border-image: linear-gradient(#a77b1e, #ecd27c, #a77b1e, #ecd27c, #a77b1e) 1; }
+.kv-zari { height: 46px; background: repeating-linear-gradient(90deg, #7a1a22 0 7px, #0000 7px 14px) 0 100%/100% 5px no-repeat, linear-gradient(#0000 40%, #fbf6e9 40% 52%, #0000 52% 66%, #fbf6e9 66% 72%, #0000 72%), var(--zari); }
+.kv-zari.thin { height: 20px; margin: 0 26px; }
+.kv h1 { font: 400 58px/1 'Marcellus', serif; color: #7a1a22; }
+.kv h2 { font: 400 32px 'Marcellus', serif; color: #7a1a22; margin: 4px 0 8px !important; }
+.kv h3 { font: 400 23px 'Marcellus', serif; color: #7a1a22; margin: 2px 0 !important; }
+.kv-small { font: 600 10.5px/1.7 Inter, sans-serif; letter-spacing: .22em; text-transform: uppercase; color: #8b6a1f; }
+.kv-ml { font: 400 17px 'Manjari', sans-serif; color: #8b6a1f; }
+.kv-ml-big { font: 700 32px 'Manjari', sans-serif; color: #7a1a22; }
+.kv-gap { margin-top: 36px !important; }
+.kv-line { font-style: italic; max-width: 320px; margin: 10px auto !important; }
+.kv-gate { background: #2b1d0c; }
+.kv-drape { position: absolute; top: 0; bottom: 0; width: 50.2%; background: repeating-linear-gradient(90deg, #fbf6e9 0 26px, #e9dfc6 40px, #fbf6e9 56px); transition: transform 1.3s 1.2s cubic-bezier(.7,0,.25,1); }
+.kv-drape::after { content: ''; position: absolute; top: 0; bottom: 0; width: 46px; background: linear-gradient(90deg, #8d6415, #f1d885 30%, #7a1a22 31% 38%, #f1d885 39%, #a77b1e); }
+.kv-drape.l { left: 0; } .kv-drape.l::after { right: 0; } .kv-drape.r { right: 0; } .kv-drape.r::after { left: 0; transform: scaleX(-1); }
+.kv-gate.is-opening .kv-drape.l { transform: translateX(-102%); } .kv-gate.is-opening .kv-drape.r { transform: translateX(102%); }
+.kv-lampwrap { position: relative; display: grid; gap: 18px; justify-items: center; padding: 36px 30px; background: radial-gradient(closest-side, #fbf6e9 74%, #fbf6e900); transition: opacity .7s 1.4s; }
+.kv-gate.is-opening .kv-lampwrap { opacity: 0; }
+.kv .lamp .flame { animation: kv-flame .9s ease-in-out infinite alternate; }
+.kv .lamp.lit { filter: drop-shadow(0 0 16px #ffb62788); }
+@keyframes kv-flame { to { transform: scale(.88, 1.12) rotate(3deg); } }
+.kv-hero { padding: 34px 24px 20px; display: grid; justify-items: center; gap: 8px; }
+.kv-and { font: 34px 'Pinyon Script', cursive; color: #a77b1e; }
+.kv-muhurtham { border-block: 4px double #a77b1e; width: 100%; padding: 16px 0; margin: 12px 0; }
+.kv-date { font-size: 24px; font-weight: 500; }
+.kv-cd { gap: 14px; } .kv-cd .cd-unit { width: 68px; height: 68px; min-width: 0; border-radius: 50%; border: 2px solid #a77b1e; outline: 1px solid #7a1a22; outline-offset: 3px; justify-content: center; padding: 0; } .kv-cd .cd-num { font-size: 24px; } .kv-cd .cd-label { font-size: 7.5px; }
+.kv-jasmine { display: flex; justify-content: space-between; padding: 0 18px; height: 84px; }
+.kv-jasmine span { width: 9px; background: radial-gradient(circle, #fff 55%, #c9d29a 62%, #0000 72%) top/9px 9px repeat-y; position: relative; transform-origin: top; animation: kv-swing 3.4s ease-in-out infinite alternate; filter: drop-shadow(0 1px 1px #0005); }
+.kv-jasmine b { position: absolute; bottom: -9px; left: -1px; width: 11px; height: 11px; border-radius: 50% 50% 60% 60%; background: #d9782d; }
+@keyframes kv-swing { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+.kv section { padding: 40px 26px; }
+.kv-person { margin: 18px 0; }
+.kv-band { margin: 22px -26px; padding: 26px; background: linear-gradient(#fff9, #fff9) padding-box; border-block: 14px solid; border-image: var(--zari) 1; display: grid; gap: 3px; }
+.kv-path { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 30px; }
+.kv-path li + li { border-top: 1px dashed #a77b1e88; padding-top: 24px; }
+.kv-gal .gal-item img { padding: 5px; background: var(--zari); aspect-ratio: 1; }

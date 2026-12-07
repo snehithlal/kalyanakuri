@@ -1,0 +1,35 @@
+.bw { --accent: #1f6b66; --accent-ink: #fff; background: #0e2c2c; color: #163b39; min-height: 100vh; font-family: 'Cormorant Garamond', serif; font-size: 19px; }
+.bw .inv { background: #f3ecdc; }
+.bw h1 { font: 600 italic 56px/1.05 'Cormorant Garamond', serif; margin: 14px 0 !important; } .bw h1 em { display: block; font: 38px 'Pinyon Script', cursive; color: #c2603a; }
+.bw h2 { font: 600 italic 36px/1.15 'Cormorant Garamond', serif; margin: 4px 0 !important; } .bw h3 { font: 600 24px 'Cormorant Garamond', serif; margin: 0 !important; }
+.bw-small { font: 600 10.5px/1.8 Inter, sans-serif; letter-spacing: .22em; text-transform: uppercase; opacity: .8; }
+.bw-line { font-style: italic; max-width: 310px; margin: 8px auto !important; }
+.bw-date { font-size: 26px; font-weight: 600; margin-top: 16px !important; }
+.bw-hero { padding: 66px 22px 0; background: linear-gradient(#a9cfd0, #f6dcc0 62%, #f6c49b); min-height: 100svh; display: flex; flex-direction: column; align-items: center; }
+.bw-hero .bw-scene { display: block; width: calc(100% + 44px); height: 300px; }
+.bw-sail { position: relative; z-index: 2; margin: auto 0 -88px; align-self: stretch; height: 84px; }
+.bw-sail svg { position: absolute; animation: bw-drift 18s linear infinite alternate; } @keyframes bw-drift { from { left: -4%; } to { left: calc(100% - 140px); } }
+.bw-ripple { animation: bw-rip 4s ease-in-out infinite alternate; } @keyframes bw-rip { to { transform: translateX(26px); } }
+.bw-gate { background: linear-gradient(#a9cfd0, #f6c49b 70%, #2f7a78 70%); }
+.bw-gate > .bw-scene { position: absolute; bottom: 0; left: 0; width: 100%; height: 62%; }
+.bw-mist { position: absolute; width: 190%; height: 52%; left: -45%; background: radial-gradient(ellipse closest-side, #fff 20%, #ffffffd9 55%, #fff0); transition: transform 2.2s ease-in, opacity 2.2s; animation: bw-mist 7s ease-in-out infinite alternate; }
+.bw-mist.a { top: -6%; } .bw-mist.b { top: 30%; animation-delay: -3s; } .bw-mist.c { top: 62%; animation-delay: -5s; }
+@keyframes bw-mist { from { translate: -6% 0; } to { translate: 6% 0; } }
+.bw-gate.is-opening .bw-mist.a { transform: translateX(-100%); opacity: 0; } .bw-gate.is-opening .bw-mist.b { transform: translateX(100%); opacity: 0; } .bw-gate.is-opening .bw-mist.c { transform: translateX(-100%); opacity: 0; }
+.bw-gatetext { position: relative; color: #163b39; display: grid; gap: 14px; padding: 20px; transition: opacity .5s; } .bw .bw-gatetext h2 { font: 600 italic 42px 'Cormorant Garamond', serif; margin: 0; } .bw-gatetext p { margin: 0; } .bw-gatetext p:not(.gate-hint) { margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 20px; }
+.bw-deep { background: #14403f; color: #eef4e8; }
+.bw-cd .cd-unit { border-bottom: 3px solid #f0a875; background: #ffffff10; border-radius: 10px 10px 0 0; }
+.bw-person { margin-top: 36px; }
+.bw .bw-journey { background: linear-gradient(#dfeadb, #c8ddcf); padding-inline: 0; }
+.bw-river { position: relative; margin-top: 30px; }
+.bw-river > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.bw-river > svg path { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.bw-water { stroke: #4f9d9a; stroke-width: 62; } .bw-wake { stroke: #e6f6f1; stroke-width: 2; stroke-dasharray: 3 14; animation: bw-flow 3s linear infinite; } @keyframes bw-flow { to { stroke-dashoffset: -51; } }
+.bw-boat { position: absolute; z-index: 2; width: 0; height: 0; } .bw-boat > div { position: absolute; width: 104px; left: -52px; top: -30px; }
+.bw-mile { position: absolute; translate: 0 -50%; width: 39%; font-size: 15.5px; line-height: 1.35; } .bw-mile.l { left: 3%; text-align: right; } .bw-mile.r { right: 3%; text-align: left; }
+.bw-mile span { display: inline-block; background: #c2603a; color: #fff; font: 700 11px Inter, sans-serif; padding: 4px 9px; border-radius: 99px; margin-bottom: 6px; }
+.bw-sand { background: #f3ecdc; }
+.bw-jetty { display: grid; grid-template-columns: 74px 1fr; gap: 14px; text-align: left; align-items: center; background: #fffaf0; border-radius: 16px; padding: 18px; margin: 18px 0; border-bottom: 6px solid #8a6a4f; box-shadow: 0 12px 24px #14403f1f; }
+.bw-jetty .acts { grid-column: 1 / -1; margin-top: 0; }
+.bw-cal { background: #14403f; color: #fff; border-radius: 12px; text-align: center; padding: 10px 0; } .bw-cal b { display: block; font-size: 36px; line-height: 1; } .bw-cal span { font: 700 11px Inter, sans-serif; text-transform: uppercase; letter-spacing: .16em; }
+.bw-gal .gal-item:nth-child(odd) { transform: translateY(18px); } .bw-gal .gal-item img { border-radius: 14px 60px; }

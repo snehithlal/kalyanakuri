@@ -1,0 +1,31 @@
+.wt { --accent: #191612; --accent-ink: #f4efe2; --act-radius: 0; background: #514b40; color: #191612; min-height: 100vh; font-family: 'Cormorant Garamond', serif; font-size: 17.5px; line-height: 1.4; font-weight: 500; }
+.wt .inv { background: radial-gradient(#00000009 1px, #0000 1.5px) 0 0/5px 5px, #efe9da; padding: 0 16px; }
+.wt section { padding: 22px 0; border-bottom: 1px solid #19161255; }
+.wt header { padding-top: 56px; }
+.wt-mast { font-family: 'UnifrakturMaguntia', serif; font-weight: 400; }
+.wt h1.wt-mast { font-size: clamp(36px, 11vw, 56px); line-height: 1.05; margin: 6px 0 !important; }
+.wt-ear { font: 600 9.5px Inter, sans-serif; letter-spacing: .22em; text-transform: uppercase; }
+.wt-dateline { display: flex; justify-content: space-between; border-block: 3px double #191612; padding: 5px 0; font: 600 10px Inter, sans-serif; text-transform: uppercase; letter-spacing: .1em; }
+.wt-headline { font: 900 42px/1.02 'Playfair Display', serif; text-transform: uppercase; margin: 18px 0 8px !important; }
+.wt-deck { font: italic 19px 'Playfair Display', serif; }
+.wt figure { margin: 16px 0 0; } .wt figure img { width: 100%; aspect-ratio: 4/3.4; object-fit: cover; filter: grayscale(1) contrast(1.15); } .wt figcaption { font-style: italic; font-size: 14px; border-bottom: 1px solid #191612; padding: 5px 0; }
+.wt-cols { columns: 2; column-gap: 18px; column-rule: 1px solid #19161244; text-align: left; hyphens: auto; } .wt-cols p { margin-bottom: 10px !important; }
+.wt-lead::first-letter { float: left; font: 900 52px/.85 'Playfair Display', serif; padding: 3px 6px 0 0; }
+.wt h3 { font: 900 20px 'Playfair Display', serif; text-transform: uppercase; margin-bottom: 12px !important; }
+.wt-rule { border-block: 2px solid #191612; padding: 6px 0; }
+.wt h4 { font: 900 22px/1.15 'Playfair Display', serif; margin: 0 0 4px; }
+.wt-box { border: 4px double #191612 !important; margin: 20px 0; padding: 20px 6px !important; }
+.wt-cd { gap: 0; } .wt-cd .cd-unit + .cd-unit { border-left: 1px solid #191612; } .wt-cd .cd-num { font: 900 36px 'Playfair Display', serif; }
+.wt-notice { border: 1px solid #191612; padding: 16px 12px; margin: 14px 0; box-shadow: 4px 4px 0 #19161222; } .wt-when { font: 600 11px Inter, sans-serif; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 6px !important; }
+.wt-two { columns: 2; column-gap: 16px; column-rule: 1px solid #19161244; text-align: left; } .wt-art { break-inside: avoid; margin-bottom: 18px; } .wt-art h4 { font-size: 18px; font-style: italic; }
+.wt-gal { grid-template-columns: 1fr 1fr 1fr; gap: 6px; } .wt-gal img { filter: grayscale(1); transition: filter .4s; } .wt-gal button:hover img { filter: none; } .wt-gal .gal-item:first-child { grid-column: span 2; grid-row: span 2; } .wt-gal .gal-item:first-child img { aspect-ratio: auto; height: 100%; } .wt-gal .gal-item:first-child > button { height: 100%; }
+.wt .wt-small-ads { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } .wt-small-ads > div { border: 1px dashed #191612; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 15.5px; }
+.wt-chip { display: inline-flex; align-items: center; gap: 4px; margin: 0 4px; } .wt-chip i { width: 12px; height: 12px; border-radius: 50%; border: 1px solid #191612; } .wt-sun { font-size: 34px; line-height: 1; }
+.wt footer { padding: 18px 0 46px; } .wt footer .wt-headline { font-size: 30px; } .wt footer .rsvp { margin-top: 18px; }
+.wt-gate { background: radial-gradient(circle, #6b6354, #25211b 75%); perspective: 1200px; color: #efe9da; }
+.wt-gatewrap { display: grid; gap: 34px; justify-items: center; }
+.wt-folded { width: min(300px, 82vw); height: 390px; background: #efe9da; color: #191612; padding: 22px 18px; box-sizing: border-box; box-shadow: 0 30px 50px #000a; rotate: -5deg; animation: wt-in 1s cubic-bezier(.2,.8,.3,1) both; transition: transform 1.7s cubic-bezier(.6,-.2,.4,1), rotate 1.7s; }
+@keyframes wt-in { from { transform: scale(0) rotate(-900deg); } }
+.wt-folded .wt-mast { font-size: 27px; margin: 0; } .wt-folded hr { border: 0; border-top: 3px double #191612; } .wt-folded h2 { font: 900 48px/1 'Playfair Display', serif; text-transform: uppercase; margin: 16px 0; } .wt-folded p { font: italic 17px 'Playfair Display', serif; margin: 0; }
+.wt-lines { height: 80px; margin-top: 18px; background: repeating-linear-gradient(#19161266 0 3px, #0000 3px 10px) left/47% 100% no-repeat, repeating-linear-gradient(#19161266 0 3px, #0000 3px 10px) right/47% 100% no-repeat; }
+.wt-gate.is-opening .wt-folded { transform: scale(3.6) rotate(360deg); rotate: 0deg; }
