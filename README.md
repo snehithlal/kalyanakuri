@@ -15,6 +15,16 @@ npm run preview    # serve the built site
 
 `dist/` is a plain static site, so it can go on any free static host.
 
+### Deploy to GitHub Pages
+
+`.github/workflows/deploy.yml` builds the site and publishes it on every push to `main`.
+
+1. Push the repository to GitHub.
+2. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions** (once).
+3. Push to `main` (or run the workflow from the Actions tab). The address is `https://<your-username>.github.io/<repository-name>/`.
+
+The site uses relative paths and `#/` routes, so it works under that sub-folder with no extra setup, and with a custom domain too.
+
 ## Pages
 
 | Address | What it shows |
